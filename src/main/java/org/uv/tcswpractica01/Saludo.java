@@ -9,12 +9,12 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author sinoe
+ * @author zallix
  */
 public class Saludo implements Mensaje {
 
     @Override
     public void msg() {
-        Logger.getLogger(Saludo.class.getName()).log(Level.INFO, "HOLA MUNDO");
+        Logger.getLogger(Saludo.class.getName()).log(Level.INFO, "HOLA MUNDOOOO");
     }   
 }

@@ -13,7 +13,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author sinoe
+ * @author zallix
  */
 public class ConexionDB {
 
@@ -28,7 +28,7 @@ public class ConexionDB {
 
     private String url = "jdbc:postgresql://localhost:5432/ejemplo";
     private String usr = "postgres";
-    private String pwd = "710563";
+    private String pwd = "pastel";
 
     private Connection con = null;
 
@@ -36,7 +36,7 @@ public class ConexionDB {
         try {
             con = DriverManager.getConnection(url, usr, pwd);
 
-            Logger.getLogger(ConexionDB.class.getName()).log(Level.INFO, "SE CONECTO");
+            Logger.getLogger(ConexionDB.class.getName()).log(Level.INFO, "Conectau");
         } catch (SQLException ex) {
             Logger.getLogger(ConexionDB.class.getName()).log(Level.SEVERE, null, ex);
         }

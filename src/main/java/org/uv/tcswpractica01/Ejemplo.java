@@ -9,7 +9,7 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author sinoe
+ * @author zallix
  */
 public class Ejemplo {
 
@@ -43,7 +43,6 @@ public class Ejemplo {
         this.b = b;
     }
     
-//    SUMA Y DEVUELVE EL RESULTADO, ADEMAS DE REGISTRARLO 
     public int suma() {
         int c = a + b;
         LOGGER.log(Level.INFO, "SUMA {0}", c);

@@ -9,12 +9,12 @@ import java.util.logging.Logger;
 
 /**
  *
- * @author sinoe
+ * @author zallix
  */
 public class SaludoI implements IMensaje{
 
     @Override
     public void imprimir() {
-        Logger.getLogger(SaludoI.class.getName()).log(Level.INFO, "HOLA MUNDO");
+        Logger.getLogger(SaludoI.class.getName()).log(Level.INFO, "HOLA MUNDoO");
     }
 }

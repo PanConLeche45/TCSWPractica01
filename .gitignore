@@ -1,1 +1,10 @@
-target/
+# Ignorar archivos específicos de NetBeans y Java
+/nbproject/
+/build/
+/dist/
+*.jar
+*.class
+# Ignorar archivos de registro (logs)
+*.log
+# Ignorar dependencias de Maven (si usas Maven)
+/target/
